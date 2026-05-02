@@ -1,0 +1,80 @@
+.auth-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+}
+
+.auth-wrapper {
+  width: 100%;
+  max-width: 460px;
+}
+
+.auth-card {
+  border: 1px solid rgb(236, 226, 226);
+  border-radius: 8px;
+  padding: 20px;
+  background: #fff;
+}
+
+.auth-card h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: rgb(148, 11, 86);
+}
+
+.auth-form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.auth-form-group label {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.auth-form-group input {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+.auth-submit-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+  background: rgb(148, 11, 86);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-note {
+  margin-top: 8px;
+  color: #666;
+  font-size: 14px;
+}
+
+.auth-global-message {
+  margin-top: 14px;
+  color: rgb(148, 11, 86);
+  font-weight: 600;
+}
+
+.auth-switch-btn {
+  margin-top: 14px;
+  border: 1px solid rgb(148, 11, 86);
+  background: #fff;
+  color: rgb(148, 11, 86);
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .auth-wrapper {
+    max-width: 100%;
+  }
+}
